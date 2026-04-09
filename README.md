@@ -6,7 +6,8 @@ System intelligence for software teams.
 
 **macOS (Homebrew)**
 ```sh
-brew install lumrapp/lumr/lumr
+brew tap lumrapp/tap
+brew install lumr
 ```
 
 **Linux / macOS (shell installer)**
