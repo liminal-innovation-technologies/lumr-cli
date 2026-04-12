@@ -17,6 +17,8 @@ curl --proto '=https' --tlsv1.2 -LsSf https://github.com/lumrapp/lumr-cli/releas
 
 Or download a binary directly from the [latest release](https://github.com/lumrapp/lumr-cli/releases/latest).
 
+After installing, sign in at [lumr.app](https://lumr.app) to get started.
+
 ## Learn more
 
 [lumr.app](https://lumr.app)
